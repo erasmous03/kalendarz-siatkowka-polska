@@ -1,5 +1,25 @@
 [
   {
+    "checked_at_utc": "2026-12-09T22:36:03Z",
+    "result": "ok",
+    "added": [],
+    "updated": [],
+    "confirmed_in_source": 29,
+    "awaiting_schedule": 0,
+    "sources": {
+      "PZPS": {
+        "result": "ok",
+        "matches": 25,
+        "awaiting_schedule": 0
+      },
+      "CEV ME 2026": {
+        "result": "ok",
+        "matches": 9,
+        "awaiting_schedule": 0
+      }
+    }
+  },
+  {
     "checked_at_utc": "2026-12-08T19:38:13Z",
     "result": "ok",
     "added": [],
@@ -1800,20 +1820,6 @@
     "checked_at_utc": "2026-09-13T10:32:51Z",
     "result": "ok",
     "added": [],
-    "updated": [],
-    "confirmed_in_source": 5,
-    "awaiting_schedule": 0
-  },
-  {
-    "checked_at_utc": "2026-09-12T21:07:08Z",
-    "result": "ok",
-    "added": [
-      "MFB-02",
-      "MFB-06",
-      "MFB-09",
-      "MFB-13",
-      "MFB-15"
-    ],
     "updated": [],
     "confirmed_in_source": 5,
     "awaiting_schedule": 0
