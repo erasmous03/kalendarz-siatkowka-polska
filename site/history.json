@@ -1,5 +1,25 @@
 [
   {
+    "checked_at_utc": "2026-12-11T00:24:57Z",
+    "result": "ok",
+    "added": [],
+    "updated": [],
+    "confirmed_in_source": 29,
+    "awaiting_schedule": 0,
+    "sources": {
+      "PZPS": {
+        "result": "ok",
+        "matches": 25,
+        "awaiting_schedule": 0
+      },
+      "CEV ME 2026": {
+        "result": "ok",
+        "matches": 9,
+        "awaiting_schedule": 0
+      }
+    }
+  },
+  {
     "checked_at_utc": "2026-12-09T22:36:03Z",
     "result": "ok",
     "added": [],
@@ -1815,13 +1835,5 @@
         "awaiting_schedule": 0
       }
     }
-  },
-  {
-    "checked_at_utc": "2026-09-13T10:32:51Z",
-    "result": "ok",
-    "added": [],
-    "updated": [],
-    "confirmed_in_source": 5,
-    "awaiting_schedule": 0
   }
 ]
