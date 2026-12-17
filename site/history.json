@@ -1,5 +1,25 @@
 [
   {
+    "checked_at_utc": "2026-12-17T14:29:31Z",
+    "result": "ok",
+    "added": [],
+    "updated": [],
+    "confirmed_in_source": 29,
+    "awaiting_schedule": 0,
+    "sources": {
+      "PZPS": {
+        "result": "ok",
+        "matches": 25,
+        "awaiting_schedule": 0
+      },
+      "CEV ME 2026": {
+        "result": "ok",
+        "matches": 9,
+        "awaiting_schedule": 0
+      }
+    }
+  },
+  {
     "checked_at_utc": "2026-12-16T18:09:08Z",
     "result": "ok",
     "added": [],
@@ -1769,28 +1789,6 @@
     "checked_at_utc": "2026-09-18T07:34:14Z",
     "result": "ok",
     "added": [],
-    "updated": [],
-    "confirmed_in_source": 26,
-    "awaiting_schedule": 0,
-    "sources": {
-      "PZPS": {
-        "result": "ok",
-        "matches": 25,
-        "awaiting_schedule": 0
-      },
-      "CEV ME 2026": {
-        "result": "ok",
-        "matches": 6,
-        "awaiting_schedule": 0
-      }
-    }
-  },
-  {
-    "checked_at_utc": "2026-09-17T07:35:52Z",
-    "result": "ok",
-    "added": [
-      "MEF-05"
-    ],
     "updated": [],
     "confirmed_in_source": 26,
     "awaiting_schedule": 0,
