@@ -1,10 +1,16 @@
 {
   "last_success_utc": "2026-12-26T14:19:47Z",
   "match_count": 29,
-  "last_run_utc": "2026-12-26T14:19:47Z",
-  "last_result": "ok",
+  "last_run_utc": "2026-12-27T14:42:26Z",
+  "last_result": "partial",
   "last_added": [],
-  "last_updated": [],
+  "last_updated": [
+    "PZPS-910",
+    "PZPS-911",
+    "PZPS-912",
+    "PZPS-913",
+    "PZPS-914"
+  ],
   "sources": {
     "PZPS": {
       "result": "ok",
@@ -12,9 +18,9 @@
       "awaiting_schedule": 0
     },
     "CEV ME 2026": {
-      "result": "ok",
-      "matches": 9,
-      "awaiting_schedule": 0
+      "result": "error",
+      "error": "Błąd pobierania www-old.cev.eu: HTTP Error 503: Service Unavailable"
     }
-  }
+  },
+  "last_error": "CEV ME 2026: Błąd pobierania www-old.cev.eu: HTTP Error 503: Service Unavailable"
 }
