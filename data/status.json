@@ -1,15 +1,15 @@
 {
-  "last_success_utc": "2026-12-26T14:19:47Z",
+  "last_success_utc": "2026-12-28T17:58:01Z",
   "match_count": 29,
-  "last_run_utc": "2026-12-27T14:42:26Z",
-  "last_result": "partial",
+  "last_run_utc": "2026-12-28T17:58:01Z",
+  "last_result": "ok",
   "last_added": [],
   "last_updated": [
-    "PZPS-910",
-    "PZPS-911",
-    "PZPS-912",
-    "PZPS-913",
-    "PZPS-914"
+    "MFB-02",
+    "MFB-06",
+    "MFB-09",
+    "MFB-13",
+    "MFB-15"
   ],
   "sources": {
     "PZPS": {
@@ -18,9 +18,9 @@
       "awaiting_schedule": 0
     },
     "CEV ME 2026": {
-      "result": "error",
-      "error": "Błąd pobierania www-old.cev.eu: HTTP Error 503: Service Unavailable"
+      "result": "ok",
+      "matches": 9,
+      "awaiting_schedule": 0
     }
-  },
-  "last_error": "CEV ME 2026: Błąd pobierania www-old.cev.eu: HTTP Error 503: Service Unavailable"
+  }
 }

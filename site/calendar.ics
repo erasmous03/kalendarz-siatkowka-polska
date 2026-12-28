@@ -310,80 +310,78 @@ URL:https://www.pzps.pl/pl/kalendarium
 END:VEVENT
 BEGIN:VEVENT
 UID:cev-eurovolley-2026-men-84811@polska-siatkowka
-SEQUENCE:2
-DTSTAMP:20261227T144226Z
-LAST-MODIFIED:20261227T144226Z
+SEQUENCE:3
+DTSTAMP:20261228T175801Z
+LAST-MODIFIED:20261228T175801Z
 DTSTART:20260910T130000Z
 DTEND:20260910T160000Z
-SUMMARY:Polska – Portugalia | Mistrzostwa Europy - CEV EuroVolley 2026 Me
- n
-LOCATION:Sofia (Bułgaria)
-DESCRIPTION:Reprezentacja Polski seniorów (mężczyźni). Mistrzostwa Euro
- py - CEV EuroVolley 2026 Men. Godzina w Polsce: 10.09.2026 15:00. Czas trw
- ania wpisu: szacunkowe 3 godziny.
+SUMMARY:Polska – Portugalia | ME 2026
+LOCATION:Arena 8888\, Sofia\, Bułgaria
+DESCRIPTION:Reprezentacja Polski seniorów (mężczyźni). CEV Mistrzostwa 
+ Europy 2026\, faza grupowa\, grupa B. Godzina w Polsce: 10.09.2026 15:00. 
+ Czas trwania wpisu: szacunkowe 3 godziny.
 URL:https://www-old.cev.eu/Competition-Area/MatchPage.aspx?mID=84811&ID=157
  2
 END:VEVENT
 BEGIN:VEVENT
 UID:cev-eurovolley-2026-men-84482@polska-siatkowka
-SEQUENCE:2
-DTSTAMP:20261227T144226Z
-LAST-MODIFIED:20261227T144226Z
+SEQUENCE:3
+DTSTAMP:20261228T175801Z
+LAST-MODIFIED:20261228T175801Z
 DTSTART:20260912T130000Z
 DTEND:20260912T160000Z
-SUMMARY:Polska – Izrael | Mistrzostwa Europy - CEV EuroVolley 2026 Men
-LOCATION:Sofia (Bułgaria)
-DESCRIPTION:Reprezentacja Polski seniorów (mężczyźni). Mistrzostwa Euro
- py - CEV EuroVolley 2026 Men. Godzina w Polsce: 12.09.2026 15:00. Czas trw
- ania wpisu: szacunkowe 3 godziny.
+SUMMARY:Polska – Izrael | ME 2026
+LOCATION:Arena 8888\, Sofia\, Bułgaria
+DESCRIPTION:Reprezentacja Polski seniorów (mężczyźni). CEV Mistrzostwa 
+ Europy 2026\, faza grupowa\, grupa B. Godzina w Polsce: 12.09.2026 15:00. 
+ Czas trwania wpisu: szacunkowe 3 godziny.
 URL:https://www-old.cev.eu/Competition-Area/MatchPage.aspx?mID=84482&ID=157
  2
 END:VEVENT
 BEGIN:VEVENT
 UID:cev-eurovolley-2026-men-84485@polska-siatkowka
-SEQUENCE:2
-DTSTAMP:20261227T144226Z
-LAST-MODIFIED:20261227T144226Z
+SEQUENCE:3
+DTSTAMP:20261228T175801Z
+LAST-MODIFIED:20261228T175801Z
 DTSTART:20260913T160000Z
 DTEND:20260913T190000Z
-SUMMARY:Macedonia Północna – Polska | Mistrzostwa Europy - CEV EuroVoll
- ey 2026 Men
-LOCATION:Sofia (Bułgaria)
-DESCRIPTION:Reprezentacja Polski seniorów (mężczyźni). Mistrzostwa Euro
- py - CEV EuroVolley 2026 Men. Godzina w Polsce: 13.09.2026 18:00. Czas trw
- ania wpisu: szacunkowe 3 godziny.
+SUMMARY:Macedonia Północna – Polska | ME 2026
+LOCATION:Arena 8888\, Sofia\, Bułgaria
+DESCRIPTION:Reprezentacja Polski seniorów (mężczyźni). CEV Mistrzostwa 
+ Europy 2026\, faza grupowa\, grupa B. Godzina w Polsce: 13.09.2026 18:00. 
+ Czas trwania wpisu: szacunkowe 3 godziny.
 URL:https://www-old.cev.eu/Competition-Area/MatchPage.aspx?mID=84485&ID=157
  2
 END:VEVENT
 BEGIN:VEVENT
 UID:cev-eurovolley-2026-men-84489@polska-siatkowka
-SEQUENCE:2
-DTSTAMP:20261227T144226Z
-LAST-MODIFIED:20261227T144226Z
+SEQUENCE:3
+DTSTAMP:20261228T175801Z
+LAST-MODIFIED:20261228T175801Z
 DTSTART:20260915T160000Z
 DTEND:20260915T190000Z
-SUMMARY:Polska – Ukraina | Mistrzostwa Europy - CEV EuroVolley 2026 Men
-LOCATION:Sofia (Bułgaria)
-DESCRIPTION:Reprezentacja Polski seniorów (mężczyźni). Mistrzostwa Euro
- py - CEV EuroVolley 2026 Men. Godzina w Polsce: 15.09.2026 18:00. Czas trw
- ania wpisu: szacunkowe 3 godziny.
+SUMMARY:Polska – Ukraina | ME 2026
+LOCATION:Arena 8888\, Sofia\, Bułgaria
+DESCRIPTION:Reprezentacja Polski seniorów (mężczyźni). CEV Mistrzostwa 
+ Europy 2026\, faza grupowa\, grupa B. Godzina w Polsce: 15.09.2026 18:00. 
+ Czas trwania wpisu: szacunkowe 3 godziny.
 URL:https://www-old.cev.eu/Competition-Area/MatchPage.aspx?mID=84489&ID=157
  2
 END:VEVENT
 BEGIN:VEVENT
 UID:cev-eurovolley-2026-men-84491@polska-siatkowka
-SEQUENCE:3
-DTSTAMP:20261227T144226Z
-LAST-MODIFIED:20261227T144226Z
+SEQUENCE:4
+DTSTAMP:20261228T175801Z
+LAST-MODIFIED:20261228T175801Z
 DTSTART:20260916T160000Z
 DTEND:20260916T190000Z
-SUMMARY:Polska – Bułgaria | Mistrzostwa Europy - CEV EuroVolley 2026 Men
-LOCATION:Sofia (Bułgaria)
-DESCRIPTION:Reprezentacja Polski seniorów (mężczyźni). Mistrzostwa Euro
- py - CEV EuroVolley 2026 Men. Godzina w Polsce: 16.09.2026 18:00. Czas trw
- ania wpisu: szacunkowe 3 godziny.
-URL:https://www-old.cev.eu/Competition-Area/Competition.aspx?ID=1572&PID=29
- 90
+SUMMARY:Polska – Bułgaria | ME 2026
+LOCATION:Arena 8888\, Sofia\, Bułgaria
+DESCRIPTION:Reprezentacja Polski seniorów (mężczyźni). CEV Mistrzostwa 
+ Europy 2026\, faza grupowa\, grupa B. Godzina w Polsce: 16.09.2026 18:00. 
+ Czas trwania wpisu: szacunkowe 3 godziny.
+URL:https://www-old.cev.eu/Competition-Area/MatchPage.aspx?mID=84491&ID=157
+ 2
 END:VEVENT
 BEGIN:VEVENT
 UID:cev-eurovolley-2026-men-85075@polska-siatkowka
