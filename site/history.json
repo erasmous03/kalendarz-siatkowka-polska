@@ -1,5 +1,20 @@
 [
   {
+    "checked_at_utc": "2027-01-02T14:41:28Z",
+    "result": "ok",
+    "added": [],
+    "updated": [],
+    "confirmed_in_source": 0,
+    "awaiting_schedule": 0,
+    "sources": {
+      "PZPS": {
+        "result": "ok",
+        "matches": 0,
+        "awaiting_schedule": 0
+      }
+    }
+  },
+  {
     "checked_at_utc": "2027-01-01T15:55:53Z",
     "result": "ok",
     "added": [],
@@ -1768,26 +1783,6 @@
   },
   {
     "checked_at_utc": "2026-10-04T15:07:29Z",
-    "result": "ok",
-    "added": [],
-    "updated": [],
-    "confirmed_in_source": 29,
-    "awaiting_schedule": 0,
-    "sources": {
-      "PZPS": {
-        "result": "ok",
-        "matches": 25,
-        "awaiting_schedule": 0
-      },
-      "CEV ME 2026": {
-        "result": "ok",
-        "matches": 9,
-        "awaiting_schedule": 0
-      }
-    }
-  },
-  {
-    "checked_at_utc": "2026-10-03T07:39:12Z",
     "result": "ok",
     "added": [],
     "updated": [],
